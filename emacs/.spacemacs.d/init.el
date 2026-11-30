@@ -690,13 +690,13 @@ before packages are loaded."
 
     ;; Set colors for priorities in agenda
     (setq org-agenda-fontify-priorities t)
-    ;; org-priority-to-value returns integers (1,2,...) in org 9.6+, not ASCII char codes
+    ;; Agenda looks up priority faces by character, e.g. ?1 for [#1].
     (setq org-priority-faces
-          '((1 . (:foreground "tomato" :weight bold))
-            (2 . (:foreground "dark salmon"))
-            (3 . (:foreground "burlywood2"))
-            (4 . (:foreground "grey72"))
-            (5 . (:foreground "grey40"))))
+          '((?1 . (:foreground "tomato" :weight bold))
+            (?2 . (:foreground "dark salmon"))
+            (?3 . (:foreground "burlywood2"))
+            (?4 . (:foreground "grey72"))
+            (?5 . (:foreground "grey40"))))
     )
 
   (setq org-priority-highest 1)
